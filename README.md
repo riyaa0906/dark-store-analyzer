@@ -1,5 +1,5 @@
 # Dark Store Economy Viability Analyzer
-### Is India's quick commerce expansion economically defensible — city by city?
+### Is India's quick commerce expansion economically defensible, city by city?
 
 ---
 
@@ -122,7 +122,7 @@ Opens at `http://localhost:8501`
 
 - **Store counts** are from public filings and press reports. Companies do not disclose exact real-time city-level figures
 - **ZVS is relative**, not absolute. Scores rank cities against each other within this study, not against an external profitability benchmark
-- **AOV figures are national averages** — city-level AOV breakdowns are not publicly disclosed by any platform
+- **AOV figures are national averages**. City-level AOV breakdowns are not publicly disclosed by any platform
 - **Population and income data** uses Census 2011 as a base, updated with municipal estimates, not real-time
 - The model assumes equal delivery radius efficiency across platforms and cities, which may not hold in practice
 
